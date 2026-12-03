@@ -106,10 +106,16 @@ h1, h2, h3 {
     }
 
     .menu_lateral {
+        width: 250px;
+        transition: transform 0.3s ease-in-out;
+        box-shadow: 4px 0 15px  #434343;
         position: fixed;
         left: 0;
         transform: translateX(-100%);
         z-index: 90;
+    }
+    .menu_lateral.open {
+        transform: translateX(0);
     }
 
     .conteudo {
@@ -149,4 +155,15 @@ h1, h2, h3 {
     color: #000;
     line-height: 1.6;
     text-align: center;
+}
+.menu-header {
+    padding: 30px 20px;
+    background-color: #00CEC9;
+    color: #000;
+    text-align: center;
+    border-bottom: 2px solid #FF4D8D;
+}
+.placeholder {
+    color:#c790ce;
+    margin-bottom: 10px;
 }

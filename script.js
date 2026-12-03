@@ -10,4 +10,22 @@ function mudarItem(itemClicado) {
         <div class = "card-body">
             <p>${dados.resumo}</p>
         </div>`;
+
+        const menuLateral = document.querySelector('.menu_lateral');
+        const btnMenu = document.querySelector('bnt-menu');
+        if (menuLateral.classList.contains('open')) {
+            menuLateral.classList.remove('open');
+            btnMenu.innerHTML = '&#9776';
+        }
+}
+function Tmenu() {
+    const menuLateral = document.querySelector('.menu_lateral');
+    const btnMenu = document.querySelector('bnt-menu');
+    menuLateral.classList.toggle('open')
+    if (menuLateral.classList.contains('open')) {
+        btnMenu.innerHTML = '&times';
+    }
+    else {
+        btnMenu.innerHTML = '&#9776';
+    }
 }
