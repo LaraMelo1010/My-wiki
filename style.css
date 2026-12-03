@@ -127,3 +127,26 @@ h1, h2, h3 {
 .imagem:hover {
     transform: scale(1.1);
 }
+
+.card-info {
+    background-color: #6C5CE7;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px #434343;
+    padding: 40px;
+    max-width: 800px;
+    width: 100%;
+}
+.card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 30px;
+    padding-bottom: 25px;
+    border-bottom: 2px solid #c790ce;
+    margin-bottom: 25px;
+}
+.card-body p {
+    color: #000;
+    line-height: 1.6;
+    text-align: center;
+}
